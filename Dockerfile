@@ -1,4 +1,4 @@
-FROM ghcr.io/pnpm/pnpm:12.24.0-alpine AS pnpm
+FROM ghcr.io/pnpm/pnpm:12.31.0-alpine AS pnpm
 
 # The Node.js major version mirrors `.node-version`; keep them in sync.
 FROM node:26-alpine AS builder
